@@ -1,0 +1,11 @@
+{
+  "name": "Goal Soon",
+  "short_name": "GoalSoon",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08140d",
+  "theme_color": "#08140d",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "64x64", "type": "image/x-icon" }
+  ]
+}
